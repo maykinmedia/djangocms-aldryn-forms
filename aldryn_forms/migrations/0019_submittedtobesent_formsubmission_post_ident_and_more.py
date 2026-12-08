@@ -6,7 +6,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('aldryn_forms', '0018_formplugin_use_form_action'),
+        ('aldryn_forms', '0019_fix_maykin_changes'),
     ]
 
     operations = [

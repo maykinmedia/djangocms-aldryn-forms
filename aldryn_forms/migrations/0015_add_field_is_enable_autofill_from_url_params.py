@@ -5,6 +5,9 @@ from django.db import migrations, models
 
 class Migration(migrations.Migration):
 
+    replaces = [
+        ('aldryn_forms', '0013_add_field_is_enable_autofill_from_url_params'),
+    ]
     dependencies = [
         ('aldryn_forms', '0014_fileupload_name_help_text'),
     ]

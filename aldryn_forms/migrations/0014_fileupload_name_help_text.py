@@ -6,7 +6,9 @@ import aldryn_forms.sizefield.models
 
 
 class Migration(migrations.Migration):
-
+    replaces = [
+        ('aldryn_forms', '0015_fileupload_name_help_text'),
+    ]
     dependencies = [
         ('aldryn_forms', '0013_multiple_files_pload'),
     ]

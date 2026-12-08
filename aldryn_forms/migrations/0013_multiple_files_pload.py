@@ -12,6 +12,9 @@ import aldryn_forms.sizefield.models
 
 class Migration(migrations.Migration):
 
+    replaces =[
+        ('aldryn_forms', '0014_multiple_files_pload'),
+    ]
     dependencies = [
         ('aldryn_forms', '0012_auto_20190104_1242'),
     ]
